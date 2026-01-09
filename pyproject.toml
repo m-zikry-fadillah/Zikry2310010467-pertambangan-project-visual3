@@ -1,0 +1,5 @@
+[project]
+name = "PySide Widgets Project"
+
+[tool.pyside6-project]
+files = ["ChecklistUnit.py", "FormChecklistUnit.ui", "FormHauling.ui", "FormOperator.ui", "FormTroubleUnit.ui", "Hauling.py", "Operator.py", "TroubleUnit.py", "crud_ChecklistUnit.py", "crud_TroubleUnit.py", "crud_hauling.py", "crud_operator.py", "database.py", "form.ui", "main.py", "super_debug.py"]

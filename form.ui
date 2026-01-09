@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Main</class>
+ <widget class="QMainWindow" name="Main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="FormPertambangan">
+    <property name="title">
+     <string>Form Pertambangan</string>
+    </property>
+    <addaction name="actionFormOperator"/>
+    <addaction name="actionFormChecklistUnit"/>
+    <addaction name="actionFormTroubleUnit"/>
+    <addaction name="actionFormHauling_2"/>
+   </widget>
+   <addaction name="FormPertambangan"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionFormOperator">
+   <property name="text">
+    <string>FormOperator</string>
+   </property>
+  </action>
+  <action name="actionFormHauling">
+   <property name="text">
+    <string>FormHauking</string>
+   </property>
+  </action>
+  <action name="actionFormChecklistUnit">
+   <property name="text">
+    <string>FormChecklistUnit</string>
+   </property>
+  </action>
+  <action name="actionFormTroubleUnit">
+   <property name="text">
+    <string>FormTroubleUnit</string>
+   </property>
+  </action>
+  <action name="actionFormHauling_2">
+   <property name="text">
+    <string>FormHauling</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
